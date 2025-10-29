@@ -1,0 +1,273 @@
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  overflow: hidden;
+}
+
+.loading-content {
+  text-align: center;
+  z-index: 10;
+  position: relative;
+}
+
+.loading-logo {
+  animation: fadeInScale 0.8s ease;
+}
+
+.food-icon {
+  font-size: 6rem;
+  margin-bottom: 20px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.brand-name {
+  font-size: 3.5rem;
+  color: white;
+  font-weight: 800;
+  margin-bottom: 40px;
+  text-shadow: 2px 2px 20px rgba(0, 0, 0, 0.3);
+  letter-spacing: 2px;
+}
+
+.loading-animation {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.food-emoji {
+  font-size: 3rem;
+  animation: float 2s ease-in-out infinite;
+}
+
+.food-emoji:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.food-emoji:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.food-emoji:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.food-emoji:nth-child(4) {
+  animation-delay: 0.6s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-15px) rotate(5deg);
+  }
+  50% {
+    transform: translateY(0) rotate(0deg);
+  }
+  75% {
+    transform: translateY(-10px) rotate(-5deg);
+  }
+}
+
+.loading-bar-container {
+  width: 400px;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0 auto 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.loading-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #f093fb 0%, #f5576c 100%);
+  border-radius: 10px;
+  transition: width 0.3s ease;
+  box-shadow: 0 0 20px rgba(240, 147, 251, 0.8);
+  animation: glow 1.5s ease-in-out infinite;
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(240, 147, 251, 0.8);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(240, 147, 251, 1);
+  }
+}
+
+.loading-text {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.loading-percentage {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Background Animation */
+.loading-background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0.15;
+}
+
+.floating-food {
+  position: absolute;
+  font-size: 4rem;
+  animation: floatAround 20s linear infinite;
+  opacity: 0.4;
+}
+
+.floating-food:nth-child(1) {
+  top: 10%;
+  left: 10%;
+  animation-duration: 25s;
+}
+
+.floating-food:nth-child(2) {
+  top: 20%;
+  right: 15%;
+  animation-duration: 30s;
+  animation-delay: -5s;
+}
+
+.floating-food:nth-child(3) {
+  bottom: 20%;
+  left: 20%;
+  animation-duration: 22s;
+  animation-delay: -10s;
+}
+
+.floating-food:nth-child(4) {
+  bottom: 30%;
+  right: 10%;
+  animation-duration: 28s;
+  animation-delay: -15s;
+}
+
+.floating-food:nth-child(5) {
+  top: 50%;
+  left: 5%;
+  animation-duration: 26s;
+  animation-delay: -8s;
+}
+
+.floating-food:nth-child(6) {
+  top: 60%;
+  right: 5%;
+  animation-duration: 24s;
+  animation-delay: -12s;
+}
+
+@keyframes floatAround {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate(100px, -100px) rotate(90deg);
+  }
+  50% {
+    transform: translate(200px, 0) rotate(180deg);
+  }
+  75% {
+    transform: translate(100px, 100px) rotate(270deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(360deg);
+  }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .brand-name {
+    font-size: 2.5rem;
+  }
+
+  .food-icon {
+    font-size: 4rem;
+  }
+
+  .loading-animation {
+    gap: 15px;
+  }
+
+  .food-emoji {
+    font-size: 2rem;
+  }
+
+  .loading-bar-container {
+    width: 80%;
+    max-width: 300px;
+  }
+
+  .loading-text {
+    font-size: 1.1rem;
+  }
+
+  .loading-percentage {
+    font-size: 1.2rem;
+  }
+
+  .floating-food {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-name {
+    font-size: 2rem;
+  }
+
+  .food-icon {
+    font-size: 3rem;
+  }
+
+  .food-emoji {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,50 @@
+.map-container {
+  position: relative;
+  margin-top: 20px;
+}
+
+.map-container > div {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.directions-btn {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 24px;
+  background: #fff;
+  color: #ff5722;
+  border: 2px solid #ff5722;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.directions-btn:hover {
+  background: #ff5722;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 87, 34, 0.3);
+}
+
+.directions-btn span {
+  font-size: 20px;
+}
+
+@media (max-width: 768px) {
+  .directions-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+    bottom: 12px;
+    right: 12px;
+  }
+}

@@ -1,0 +1,130 @@
+.review-form-container {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+.review-form-container h3 {
+  margin: 0 0 20px;
+  font-size: 20px;
+  color: #222;
+}
+
+.review-error {
+  background: #fee;
+  color: #c33;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.review-success {
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rating-input label,
+.comment-input label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #333;
+}
+
+.stars-input {
+  display: flex;
+  gap: 4px;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+.star {
+  color: #ddd;
+  transition: color 0.2s;
+  user-select: none;
+}
+
+.star.filled {
+  color: #ffa500;
+}
+
+.star:hover {
+  transform: scale(1.1);
+}
+
+.comment-input {
+  position: relative;
+}
+
+.comment-input textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+  transition: border-color 0.3s;
+}
+
+.comment-input textarea:focus {
+  outline: none;
+  border-color: #ff5722;
+}
+
+.char-count {
+  position: absolute;
+  bottom: 8px;
+  right: 12px;
+  font-size: 12px;
+  color: #999;
+}
+
+.submit-review-btn {
+  align-self: flex-start;
+  padding: 12px 32px;
+  background: #ff5722;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-review-btn:hover:not(:disabled) {
+  background: #e64a19;
+}
+
+.submit-review-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .review-form-container {
+    padding: 16px;
+  }
+
+  .stars-input {
+    font-size: 28px;
+  }
+
+  .submit-review-btn {
+    width: 100%;
+  }
+}
